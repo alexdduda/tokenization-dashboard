@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T22:29:56.570713+00:00",
-  "as_of_date": "2026-12-12",
-  "market_total_usd": 20331069.0,
-  "history_days": 1416,
+  "generated_at": "2026-12-13T21:57:33.218319+00:00",
+  "as_of_date": "2026-12-13",
+  "market_total_usd": 20331673.0,
+  "history_days": 1417,
   "coverage": {
     "products_counted": 1,
     "products_tracked": 11,
@@ -841,24 +841,24 @@
       "tvl_usd": 26989956.0
     },
     {
-      "date": "2026-12-12",
-      "tvl_usd": 20331069.0
+      "date": "2026-12-13",
+      "tvl_usd": 20331673.0
     }
   ],
   "issuer_breakdown": [
     {
       "issuer_name": "Anemoy Capital",
-      "tvl_usd": 20331069.0
+      "tvl_usd": 20331673.0
     }
   ],
   "chain_breakdown": [
     {
       "chain_name": "Ethereum",
-      "tvl_usd": 16796330.0
+      "tvl_usd": 16796829.0
     },
     {
       "chain_name": "Base",
-      "tvl_usd": 3534739.0
+      "tvl_usd": 3534844.0
     }
   ],
   "products": [
@@ -895,7 +895,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 4.05772,
-      "apy_30day": 3.93024,
+      "apy_30day": 3.93541,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -929,9 +929,9 @@
       "nav_model": "accruing",
       "is_accredited_only": true,
       "inception_date": null,
-      "tvl_usd": 20331069.0,
+      "tvl_usd": 20331673.0,
       "tvl_provenance": "aggregator",
-      "tvl_as_of": "2026-12-12",
+      "tvl_as_of": "2026-12-13",
       "apy_7day": null,
       "apy_30day": null,
       "chain_count": 2,
@@ -951,8 +951,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.73,
-      "apy_30day": 3.67832,
+      "apy_7day": 3.62,
+      "apy_30day": 3.67517,
       "chain_count": 0,
       "counts_toward_market_total": false,
       "market_total_exclusion_reason": "Two reasons. OUSG is predominantly invested in BUIDL, USYC and Superstate USTB, which are tracked separately at full value, so counting it too would double count that holding. Its TVL also is not separable from USDY's in DefiLlama's combined Ondo figure, which USDY books. Shown for APY comparison only."
@@ -970,8 +970,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.82061,
-      "apy_30day": 3.64422,
+      "apy_7day": 3.45188,
+      "apy_30day": 3.63274,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -990,7 +990,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.79,
-      "apy_30day": 3.75797,
+      "apy_30day": 3.75927,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1008,8 +1008,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.69437,
-      "apy_30day": 3.64355,
+      "apy_7day": 3.4522,
+      "apy_30day": 3.63894,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1027,8 +1027,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.53182,
-      "apy_30day": 3.5224,
+      "apy_7day": 3.31966,
+      "apy_30day": 3.52336,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1047,7 +1047,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.98255,
-      "apy_30day": 3.84799,
+      "apy_30day": 3.85414,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1075,8 +1075,8 @@
   "last_ingestion_run": {
     "source_name": "defillama",
     "run_status": "succeeded",
-    "rows_written": 1885,
-    "started_at": "2026-12-12T22:29:48.407479",
+    "rows_written": 1888,
+    "started_at": "2026-12-13T21:57:27.102101",
     "error_message": null
   },
   "data_sources": [
