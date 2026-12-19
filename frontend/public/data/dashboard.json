@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T13:01:31.515316+00:00",
-  "as_of_date": "2026-12-18",
-  "market_total_usd": 19837685.0,
-  "history_days": 1422,
+  "generated_at": "2026-12-19T12:32:45.288837+00:00",
+  "as_of_date": "2026-12-19",
+  "market_total_usd": 19839559.0,
+  "history_days": 1423,
   "coverage": {
     "products_counted": 1,
     "products_tracked": 11,
@@ -842,23 +842,27 @@
     },
     {
       "date": "2026-12-18",
-      "tvl_usd": 19837685.0
+      "tvl_usd": 19838762.0
+    },
+    {
+      "date": "2026-12-19",
+      "tvl_usd": 19839559.0
     }
   ],
   "issuer_breakdown": [
     {
       "issuer_name": "Anemoy Capital",
-      "tvl_usd": 19837685.0
+      "tvl_usd": 19839559.0
     }
   ],
   "chain_breakdown": [
     {
       "chain_name": "Ethereum",
-      "tvl_usd": 16301496.0
+      "tvl_usd": 16303036.0
     },
     {
       "chain_name": "Base",
-      "tvl_usd": 3536189.0
+      "tvl_usd": 3536523.0
     }
   ],
   "products": [
@@ -894,8 +898,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 4.08886,
-      "apy_30day": 3.9668,
+      "apy_7day": 4.08962,
+      "apy_30day": 3.97318,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -929,9 +933,9 @@
       "nav_model": "accruing",
       "is_accredited_only": true,
       "inception_date": null,
-      "tvl_usd": 19837685.0,
+      "tvl_usd": 19839559.0,
       "tvl_provenance": "aggregator",
-      "tvl_as_of": "2026-12-18",
+      "tvl_as_of": "2026-12-19",
       "apy_7day": null,
       "apy_30day": null,
       "chain_count": 2,
@@ -952,7 +956,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.77,
-      "apy_30day": 3.69469,
+      "apy_30day": 3.69355,
       "chain_count": 0,
       "counts_toward_market_total": false,
       "market_total_exclusion_reason": "Two reasons. OUSG is predominantly invested in BUIDL, USYC and Superstate USTB, which are tracked separately at full value, so counting it too would double count that holding. Its TVL also is not separable from USDY's in DefiLlama's combined Ondo figure, which USDY books. Shown for APY comparison only."
@@ -970,8 +974,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.97685,
-      "apy_30day": 3.64139,
+      "apy_7day": 3.88187,
+      "apy_30day": 3.65071,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -990,7 +994,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.81,
-      "apy_30day": 3.76755,
+      "apy_30day": 3.76958,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1008,8 +1012,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.73911,
-      "apy_30day": 3.66905,
+      "apy_7day": 3.74389,
+      "apy_30day": 3.66509,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1027,8 +1031,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.58667,
-      "apy_30day": 3.53886,
+      "apy_7day": 3.59368,
+      "apy_30day": 3.54436,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1047,7 +1051,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 4.02051,
-      "apy_30day": 3.88875,
+      "apy_30day": 3.89581,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1075,8 +1079,8 @@
   "last_ingestion_run": {
     "source_name": "defillama",
     "run_status": "succeeded",
-    "rows_written": 1903,
-    "started_at": "2026-12-18T13:01:27.693093",
+    "rows_written": 1906,
+    "started_at": "2026-12-19T12:32:40.546445",
     "error_message": null
   },
   "data_sources": [
