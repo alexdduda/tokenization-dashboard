@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:49:13.020009+00:00",
-  "as_of_date": "2026-12-21",
-  "market_total_usd": 19839648.0,
-  "history_days": 1425,
+  "generated_at": "2026-12-22T14:22:28.719334+00:00",
+  "as_of_date": "2026-12-22",
+  "market_total_usd": 19323984.0,
+  "history_days": 1426,
   "coverage": {
     "products_counted": 1,
     "products_tracked": 11,
@@ -845,24 +845,24 @@
       "tvl_usd": 19838762.0
     },
     {
-      "date": "2026-12-21",
-      "tvl_usd": 19839648.0
+      "date": "2026-12-22",
+      "tvl_usd": 19323984.0
     }
   ],
   "issuer_breakdown": [
     {
       "issuer_name": "Anemoy Capital",
-      "tvl_usd": 19839648.0
+      "tvl_usd": 19323984.0
     }
   ],
   "chain_breakdown": [
     {
       "chain_name": "Ethereum",
-      "tvl_usd": 16303109.0
+      "tvl_usd": 15786395.0
     },
     {
       "chain_name": "Base",
-      "tvl_usd": 3536539.0
+      "tvl_usd": 3537589.0
     }
   ],
   "products": [
@@ -899,7 +899,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 4.08962,
-      "apy_30day": 3.9875,
+      "apy_30day": 3.99309,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -933,9 +933,9 @@
       "nav_model": "accruing",
       "is_accredited_only": true,
       "inception_date": null,
-      "tvl_usd": 19839648.0,
+      "tvl_usd": 19323984.0,
       "tvl_provenance": "aggregator",
-      "tvl_as_of": "2026-12-21",
+      "tvl_as_of": "2026-12-22",
       "apy_7day": null,
       "apy_30day": null,
       "chain_count": 2,
@@ -955,8 +955,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.52,
-      "apy_30day": 3.68703,
+      "apy_7day": 3.93,
+      "apy_30day": 3.69258,
       "chain_count": 0,
       "counts_toward_market_total": false,
       "market_total_exclusion_reason": "Two reasons. OUSG is predominantly invested in BUIDL, USYC and Superstate USTB, which are tracked separately at full value, so counting it too would double count that holding. Its TVL also is not separable from USDY's in DefiLlama's combined Ondo figure, which USDY books. Shown for APY comparison only."
@@ -974,8 +974,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.5786,
-      "apy_30day": 3.63653,
+      "apy_7day": 3.69291,
+      "apy_30day": 3.63863,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -994,7 +994,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.82,
-      "apy_30day": 3.77444,
+      "apy_30day": 3.7767,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1012,8 +1012,8 @@
       "tvl_usd": null,
       "tvl_provenance": "none",
       "tvl_as_of": null,
-      "apy_7day": 3.49929,
-      "apy_30day": 3.66139,
+      "apy_7day": 3.62078,
+      "apy_30day": 3.66532,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1032,7 +1032,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 3.5789,
-      "apy_30day": 3.53677,
+      "apy_30day": 3.54031,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1051,7 +1051,7 @@
       "tvl_provenance": "none",
       "tvl_as_of": null,
       "apy_7day": 4.02051,
-      "apy_30day": 3.91004,
+      "apy_30day": 3.91619,
       "chain_count": 0,
       "counts_toward_market_total": true,
       "market_total_exclusion_reason": null
@@ -1079,8 +1079,8 @@
   "last_ingestion_run": {
     "source_name": "defillama",
     "run_status": "succeeded",
-    "rows_written": 1912,
-    "started_at": "2026-12-21T15:49:06.206437",
+    "rows_written": 1915,
+    "started_at": "2026-12-22T14:22:18.229750",
     "error_message": null
   },
   "data_sources": [
